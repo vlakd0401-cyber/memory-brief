@@ -14,6 +14,13 @@
     "feps": 45515.0,
     "pbr": 1.93,
     "foreignRate": 45.84
+   },
+   {
+    "date": "2026-11-29",
+    "target": 458182.0,
+    "feps": 45515.0,
+    "pbr": 1.93,
+    "foreignRate": 45.84
    }
   ],
   "SK하이닉스": [
@@ -26,6 +33,13 @@
    },
    {
     "date": "2026-11-28",
+    "target": 2929091.0,
+    "feps": 354118.0,
+    "pbr": 2.56,
+    "foreignRate": 49.23
+   },
+   {
+    "date": "2026-11-29",
     "target": 2929091.0,
     "feps": 354118.0,
     "pbr": 2.56,
@@ -46,6 +60,13 @@
     "DDR4 16Gb": 76.625,
     "DDR4 8Gb": 42.714,
     "NAND 512Gb TLC": 14.238
+   },
+   {
+    "date": "2026-11-29",
+    "DDR5 16Gb": 60.333,
+    "DDR4 16Gb": 76.625,
+    "DDR4 8Gb": 42.714,
+    "NAND 512Gb TLC": 14.238
    }
   ]
  },
@@ -59,7 +80,7 @@
     "peak": 362500.0,
     "peakDate": "2026-06-18",
     "drawdown": -50.6,
-    "daysFromPeak": 163,
+    "daysFromPeak": 164,
     "past": [
      {
       "label": "2018~19년",
@@ -85,7 +106,7 @@
     "peak": 2919000.0,
     "peakDate": "2026-06-22",
     "drawdown": -62.0,
-    "daysFromPeak": 159,
+    "daysFromPeak": 160,
     "past": [
      {
       "label": "2018~19년",
@@ -111,7 +132,7 @@
     "peak": 1213.56,
     "peakDate": "2026-06-25",
     "drawdown": -46.7,
-    "daysFromPeak": 156,
+    "daysFromPeak": 157,
     "past": [
      {
       "label": "2018~19년",
@@ -208,11 +229,11 @@
     ]
    },
    "마이크론": {
-    "per": 8.7,
+    "per": 8.09,
     "fper": 3.16,
     "pbr": 5.29,
     "bps": 122.35,
-    "divYield": 0.1,
+    "divYield": 0.09,
     "annual": []
    }
   },
@@ -352,7 +373,7 @@
     "yoy": 217.2
    }
   ],
-  "updated": "2026-11-28 09:41",
+  "updated": "2026-11-29 09:41",
   "usShort": {
    "마이크론": {
     "pctFloat": 2.12,
@@ -364,7 +385,7 @@
   }
  },
  "manual": {
-  "updated": "2026-11-28 10:00",
+  "updated": "2026-11-29 10:00",
   "bull": [
    "고점 대비 낙폭이 이미 과거 두 차례 하락 사이클 최대 낙폭보다 큼(삼성전자 -51%, SK하이닉스 -63%, 마이크론 -50%)",
    "HBM 물량 상당 부분이 장기계약으로 묶였다는 발언(마이크론 '2027년 HBM 대부분 계약', 씨티 '마이크론 2027년 생산량 75% 이상 계약')과 SK하이닉스 자사주 매입 속도 2배 확대(11/27, 하루 70만주)",
@@ -451,6 +472,13 @@
    "tally": "11월 확인된 목표가 변경: 하향 8건, 상향 0건(삼성전자 3·SK하이닉스 4·마이크론 1). 투자의견은 대부분 '매수' 유지"
   },
   "contract": [
+   {
+    "label": "트렌드포스 2027~28년 시나리오",
+    "value": "기본: 2027년 중후반 안정, 2028년 하락",
+    "note": "약세 시나리오는 2027년 4분기부터 하락. 제조사는 부족이 2029~30년까지 간다고 봄",
+    "source": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028"
+   },
    {
     "label": "범용 D램 계약가 4분기",
     "value": "+10~15% (전 분기 대비)",
