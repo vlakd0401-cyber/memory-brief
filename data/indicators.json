@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-30 22:55 (KST)",
+ "asOf": "2026-12-01 06:55 (KST)",
  "items": [
   {
    "group": "내 종목",
@@ -26,44 +26,44 @@
   {
    "group": "내 종목",
    "label": "마이크론(MU)",
-   "value": "646.95",
+   "value": "690.46",
    "unit": "$",
-   "change": "7.60%",
+   "change": "6.73%",
    "dir": "up",
-   "asOf": "11/27",
+   "asOf": "11/30",
    "source": "Nasdaq",
    "sym": "MU"
   },
   {
    "group": "내 종목",
    "label": "구글(GOOGL)",
-   "value": "274.96",
+   "value": "295.16",
    "unit": "$",
-   "change": "0.68%",
+   "change": "7.35%",
    "dir": "up",
-   "asOf": "11/27",
+   "asOf": "11/30",
    "source": "Nasdaq",
    "sym": "GOOGL"
   },
   {
    "group": "내 종목",
    "label": "SOXL",
-   "value": "36.57",
+   "value": "39.60",
    "unit": "$",
-   "change": "14.21%",
+   "change": "8.29%",
    "dir": "up",
-   "asOf": "11/27",
+   "asOf": "11/30",
    "source": "NYSE Arca",
    "sym": "SOXL"
   },
   {
    "group": "업황",
    "label": "SOX 지수",
-   "value": "9,186.71",
+   "value": "9,438.71",
    "unit": "",
-   "change": "4.69%",
+   "change": "2.74%",
    "dir": "up",
-   "asOf": "11/27",
+   "asOf": "11/30",
    "source": "Yahoo Finance",
    "sym": "^SOX"
   },
@@ -100,11 +100,11 @@
   {
    "group": "거시",
    "label": "나스닥",
-   "value": "24,129.50",
+   "value": "24,479.21",
    "unit": "",
-   "change": "2.30%",
+   "change": "1.45%",
    "dir": "up",
-   "asOf": "11/27",
+   "asOf": "11/30",
    "source": "Nasdaq",
    "sym": "^IXIC"
   },
@@ -121,11 +121,11 @@
   {
    "group": "거시",
    "label": "원/달러",
-   "value": "1,329.1",
+   "value": "1,324.5",
    "unit": "원",
-   "change": "3.9원",
+   "change": "4.6원",
    "dir": "down",
-   "asOf": "11/30 22:40",
+   "asOf": "12/01",
    "source": "Yahoo Finance",
    "sym": "KRW=X"
   },
