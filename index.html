@@ -72,6 +72,7 @@ ul.sum li::marker{color:var(--ink-2)}
 @keyframes tkp{50%{opacity:.3}}
 @media (prefers-reduced-motion:reduce){.tk-live::before{animation:none}}
 .tk-item.live .tk-date{color:var(--hot)}
+.tk-item .tk-ext{color:var(--mid)!important;font-weight:600}
 .tk-sample{font-size:12px;font-weight:700;color:var(--mid);background:var(--mid-soft);border-radius:6px;padding:2px 8px}
 .tk-groups{display:flex;flex-wrap:wrap;gap:16px 36px}
 .tk-group{flex:0 1 auto;min-width:0}
@@ -468,7 +469,7 @@ footer{margin-top:36px;font-size:12.5px;color:var(--ink-2)}
   let IND = null, qTimer = null;
   const hhmm = ms => { const d = new Date(ms + 9*3600e3); return String(d.getUTCHours()).padStart(2,"0") + ":" + String(d.getUTCMinutes()).padStart(2,"0"); };
   function fmtNum(v, sym){
-    const dec = /\.KS$/.test(sym) ? 0 : sym === "KRW=X" ? 1 : 2;
+    const dec = /\.KS$/.test(sym) ? 0 : sym === "KRW=X" ? 1 : sym === "^TNX" ? 3 : 2;
     return v.toLocaleString("en-US", {minimumFractionDigits: dec, maximumFractionDigits: dec});
   }
   function marketsOpen(){
@@ -490,9 +491,11 @@ footer{margin-top:36px;font-size:12.5px;color:var(--ink-2)}
         if (typeof x.prev === "number" && x.prev){
           const diff = x.price - x.prev, pct = diff / x.prev * 100;
           it.dir = diff > 0 ? "up" : diff < 0 ? "down" : "flat";
-          it.change = it.sym === "KRW=X" ? Math.abs(diff).toFixed(1) + "원" : Math.abs(pct).toFixed(2) + "%";
+          it.change = it.sym === "KRW=X" ? Math.abs(diff).toFixed(1) + "원" : it.sym === "^TNX" ? Math.abs(diff).toFixed(3) + "%p" : Math.abs(pct).toFixed(2) + "%";
         }
-        it.asOf = x.time ? hhmm(x.time*1000) + (/\.KS$/.test(it.sym) ? " (지연 가능)" : "") : it.asOf;
+        it.asOf = x.time ? hhmm(x.time*1000) + (x.status && x.status !== "OPEN" ? " 마감" : "") : it.asOf;
+        it.extText = "";
+        if (x.ext && typeof x.ext.price === "number"){ const e = (x.ext.price / x.price - 1) * 100; it.extText = "시간외 " + fmtNum(x.ext.price, it.sym) + " (" + (e > 0 ? "+" : "") + e.toFixed(2) + "%)"; }
         it.live = true; any = true;
       });
       if (any){ IND.liveAt = hhmm(j.fetchedAt || Date.now()); renderTicker(IND); }
@@ -501,7 +504,7 @@ footer{margin-top:36px;font-size:12.5px;color:var(--ink-2)}
   function startQuotes(){
     if (!IND || !IND.items.some(i => i.sym)) return;
     loadQuotes();
-    const tick = () => { qTimer = setTimeout(async () => { if (!document.hidden) await loadQuotes(); tick(); }, marketsOpen() ? 60e3 : 10*60e3); };
+    const tick = () => { qTimer = setTimeout(async () => { if (!document.hidden) await loadQuotes(); tick(); }, marketsOpen() ? 20e3 : 5*60e3); };
     tick();
     document.addEventListener("visibilitychange", () => { if (!document.hidden) loadQuotes(); });
   }
@@ -525,13 +528,14 @@ footer{margin-top:36px;font-size:12.5px;color:var(--ink-2)}
         const dir = it.dir === "up" ? "up" : it.dir === "down" ? "down" : "flat";
         c.appendChild(el("div","tk-chg " + dir, (dir === "up" ? "▲ " : dir === "down" ? "▼ " : "– ") + (it.change || "보합")));
         if (it.asOf) c.appendChild(el("div","tk-date", it.asOf));
+        if (it.extText) c.appendChild(el("div","tk-date tk-ext", it.extText));
         row.appendChild(c);
       });
       gd.appendChild(row); groups.appendChild(gd);
     });
     box.appendChild(groups);
     const srcs = [...new Set(items.map(i => i.source).filter(Boolean))];
-    if (srcs.length) box.appendChild(el("div","tk-src", "출처: " + srcs.join(", ") + " · 주가·지수·환율은 장중 1분마다 갱신(Yahoo Finance, 한국 주식은 최대 20분 지연 가능) · 그 외 지표는 하루 4회 갱신"));
+    if (srcs.length) box.appendChild(el("div","tk-src", "출처: " + srcs.join(", ") + " · 주가·지수·환율·美 국채는 장중 20초마다 갱신(한국: 네이버 증권, 미국: Yahoo Finance) · 미국 종목은 정규장 밖이면 시간외 가격도 표시 · 그 외 지표는 하루 4회 갱신"));
     box.hidden = false;
   }
 
