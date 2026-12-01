@@ -2,7 +2,7 @@
 // 한국 종목·지수는 네이버 증권(실시간에 가까움), 미국 종목·지수·환율·금리는 Yahoo Finance(비공식) 데이터를 씁니다.
 // 15초 동안 캐시합니다. 미국 종목은 정규장 밖이면 시간외(프리·애프터마켓) 가격도 함께 보냅니다.
 const NAVER = { "005930.KS": "stock/005930", "000660.KS": "stock/000660", "^KS11": "index/KOSPI", "^KQ11": "index/KOSDAQ" };
-const YAHOO = ["MU", "GOOGL", "SOXL", "^SOX", "^IXIC", "^GSPC", "^DJI", "KRW=X", "^TNX"];
+const YAHOO = ["MU", "GOOGL", "SOXL", "^SOX", "^IXIC", "^GSPC", "^DJI", "KRW=X", "JPYKRW=X", "^TNX"];
 const EXT = new Set(["MU", "GOOGL", "SOXL"]);
 const TTL = 15;
 const num = s => { const v = parseFloat(String(s || "").replace(/,/g, "")); return isFinite(v) ? v : null; };

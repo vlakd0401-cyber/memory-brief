@@ -469,7 +469,7 @@ footer{margin-top:36px;font-size:12.5px;color:var(--ink-2)}
   let IND = null, qTimer = null;
   const hhmm = ms => { const d = new Date(ms + 9*3600e3); return String(d.getUTCHours()).padStart(2,"0") + ":" + String(d.getUTCMinutes()).padStart(2,"0"); };
   function fmtNum(v, sym){
-    const dec = /\.KS$/.test(sym) ? 0 : sym === "KRW=X" ? 1 : sym === "^TNX" ? 3 : 2;
+    const dec = /\.KS$/.test(sym) ? 0 : (sym === "KRW=X" || sym === "JPYKRW=X") ? 2 : sym === "^TNX" ? 3 : 2;
     return v.toLocaleString("en-US", {minimumFractionDigits: dec, maximumFractionDigits: dec});
   }
   function marketsOpen(){
@@ -486,12 +486,13 @@ footer{margin-top:36px;font-size:12.5px;color:var(--ink-2)}
       const j = await r.json(); const q = j && j.quotes; if (!q || !IND || !Array.isArray(IND.items)) throw 0;
       let any = false;
       IND.items.forEach(it => {
-        const x = it.sym && q[it.sym]; if (!x || typeof x.price !== "number") return;
+        const x0 = it.sym && q[it.sym]; if (!x0 || typeof x0.price !== "number") return;
+        const k = Number(it.scale) || 1; const x = Object.assign({}, x0, {price: x0.price * k, prev: typeof x0.prev === "number" ? x0.prev * k : x0.prev, ext: x0.ext ? {price: x0.ext.price * k} : null});
         it.value = fmtNum(x.price, it.sym);
         if (typeof x.prev === "number" && x.prev){
           const diff = x.price - x.prev, pct = diff / x.prev * 100;
           it.dir = diff > 0 ? "up" : diff < 0 ? "down" : "flat";
-          it.change = it.sym === "KRW=X" ? Math.abs(diff).toFixed(1) + "원" : it.sym === "^TNX" ? Math.abs(diff).toFixed(3) + "%p" : Math.abs(pct).toFixed(2) + "%";
+          it.change = (it.sym === "KRW=X" || it.sym === "JPYKRW=X") ? Math.abs(diff).toFixed(2) + "원" : it.sym === "^TNX" ? Math.abs(diff).toFixed(3) + "%p" : Math.abs(pct).toFixed(2) + "%";
         }
         it.asOf = x.time ? hhmm(x.time*1000) + (x.status && x.status !== "OPEN" ? " 마감" : "") : it.asOf;
         it.extText = "";

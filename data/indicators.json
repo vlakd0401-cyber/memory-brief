@@ -176,6 +176,18 @@
   },
   {
    "group": "거시",
+   "label": "원/엔(100엔)",
+   "value": "–",
+   "unit": "원",
+   "change": "",
+   "dir": "flat",
+   "asOf": "",
+   "source": "Yahoo Finance",
+   "sym": "JPYKRW=X",
+   "scale": 100
+  },
+  {
+   "group": "거시",
    "label": "美 기준금리",
    "value": "3.75~4.00",
    "unit": "%",
