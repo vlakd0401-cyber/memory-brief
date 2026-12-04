@@ -1,7 +1,7 @@
 // 실시간 시세 프록시: /api/quotes 요청만 처리하고 나머지는 정적 파일로 넘깁니다.
 // 한국 종목·지수는 네이버 증권(실시간에 가까움), 미국 종목·지수·환율·금리는 Yahoo Finance(비공식) 데이터를 씁니다.
 // 15초 동안 캐시합니다. 미국 종목은 정규장 밖이면 시간외(프리·애프터마켓) 가격도 함께 보냅니다.
-const NAVER = { "005930.KS": "stock/005930", "000660.KS": "stock/000660", "^KS11": "index/KOSPI", "^KQ11": "index/KOSDAQ" };
+const NAVER = { "005930.KS": "stock/005930", "000660.KS": "stock/000660", "010120.KS": "stock/010120", "298040.KS": "stock/298040", "^KS11": "index/KOSPI", "^KQ11": "index/KOSDAQ" };
 const YAHOO = ["MU", "GOOGL", "SOXL", "^SOX", "^IXIC", "^GSPC", "^DJI", "KRW=X", "JPYKRW=X", "^TNX"];
 const EXT = new Set(["MU", "GOOGL", "SOXL"]);
 const TTL = 15;
@@ -44,7 +44,7 @@ async function yahoo(sym) {
 
 async function quotes(ctx) {
   const cache = caches.default;
-  const key = new Request("https://quotes.cache/v2");
+  const key = new Request("https://quotes.cache/v3");
   const hit = await cache.match(key);
   if (hit) return hit;
   const out = {};

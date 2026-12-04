@@ -25,6 +25,28 @@
   },
   {
    "group": "내 종목",
+   "label": "LS ELECTRIC",
+   "value": "168,800",
+   "unit": "원",
+   "change": "1.86%",
+   "dir": "down",
+   "asOf": "12/04 09:57",
+   "source": "네이버 증권",
+   "sym": "010120.KS"
+  },
+  {
+   "group": "내 종목",
+   "label": "효성중공업",
+   "value": "2,439,000",
+   "unit": "원",
+   "change": "1.46%",
+   "dir": "up",
+   "asOf": "12/04 09:57",
+   "source": "네이버 증권",
+   "sym": "298040.KS"
+  },
+  {
+   "group": "내 종목",
    "label": "마이크론(MU)",
    "value": "761.10",
    "unit": "$",
