@@ -84,6 +84,13 @@
     "feps": 45460.0,
     "pbr": 1.96,
     "foreignRate": 45.99
+   },
+   {
+    "date": "2026-12-10",
+    "target": 462857.0,
+    "feps": 45460.0,
+    "pbr": 1.96,
+    "foreignRate": 45.99
    }
   ],
   "SK하이닉스": [
@@ -166,6 +173,13 @@
    },
    {
     "date": "2026-12-09",
+    "target": 2959048.0,
+    "feps": 354185.0,
+    "pbr": 2.84,
+    "foreignRate": 49.43
+   },
+   {
+    "date": "2026-12-10",
     "target": 2959048.0,
     "feps": 354185.0,
     "pbr": 2.84,
@@ -256,6 +270,13 @@
     "DDR4 16Gb": 72.125,
     "DDR4 8Gb": 40.696,
     "NAND 512Gb TLC": 12.659
+   },
+   {
+    "date": "2026-12-10",
+    "DDR5 16Gb": 56.167,
+    "DDR4 16Gb": 72.125,
+    "DDR4 8Gb": 40.696,
+    "NAND 512Gb TLC": 12.659
    }
   ]
  },
@@ -269,7 +290,7 @@
     "peak": 362500.0,
     "peakDate": "2026-06-18",
     "drawdown": -49.7,
-    "daysFromPeak": 174,
+    "daysFromPeak": 175,
     "past": [
      {
       "label": "2018~19년",
@@ -295,7 +316,7 @@
     "peak": 2919000.0,
     "peakDate": "2026-06-22",
     "drawdown": -57.9,
-    "daysFromPeak": 170,
+    "daysFromPeak": 171,
     "past": [
      {
       "label": "2018~19년",
@@ -317,11 +338,11 @@
     "name": "마이크론",
     "sym": "MU",
     "unit": "$",
-    "price": 665.15,
+    "price": 739.08,
     "peak": 1213.56,
     "peakDate": "2026-06-25",
-    "drawdown": -45.2,
-    "daysFromPeak": 167,
+    "drawdown": -39.1,
+    "daysFromPeak": 168,
     "past": [
      {
       "label": "2018~19년",
@@ -554,7 +575,7 @@
     "yoy": 217.2
    }
   ],
-  "updated": "2026-12-09 22:41",
+  "updated": "2026-12-10 06:41",
   "usShort": {
    "마이크론": {
     "pctFloat": 2.12,
