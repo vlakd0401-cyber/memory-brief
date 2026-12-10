@@ -91,6 +91,13 @@
     "feps": 45460.0,
     "pbr": 2.01,
     "foreignRate": 45.97
+   },
+   {
+    "date": "2026-12-11",
+    "target": 462857.0,
+    "feps": 45460.0,
+    "pbr": 2.01,
+    "foreignRate": 45.97
    }
   ],
   "SK하이닉스": [
@@ -183,6 +190,13 @@
     "target": 2959048.0,
     "feps": 354185.0,
     "pbr": 2.92,
+    "foreignRate": 49.34
+   },
+   {
+    "date": "2026-12-11",
+    "target": 2959048.0,
+    "feps": 354185.0,
+    "pbr": 2.89,
     "foreignRate": 49.34
    }
   ],
@@ -277,6 +291,13 @@
     "DDR4 16Gb": 71.625,
     "DDR4 8Gb": 40.607,
     "NAND 512Gb TLC": 12.659
+   },
+   {
+    "date": "2026-12-11",
+    "DDR5 16Gb": 55.833,
+    "DDR4 16Gb": 71.625,
+    "DDR4 8Gb": 40.607,
+    "NAND 512Gb TLC": 12.659
    }
   ]
  },
@@ -286,11 +307,11 @@
     "name": "삼성전자",
     "sym": "005930.KS",
     "unit": "원",
-    "price": 188200.0,
+    "price": 186900.0,
     "peak": 362500.0,
     "peakDate": "2026-06-18",
-    "drawdown": -48.1,
-    "daysFromPeak": 175,
+    "drawdown": -48.4,
+    "daysFromPeak": 176,
     "past": [
      {
       "label": "2018~19년",
@@ -312,11 +333,11 @@
     "name": "SK하이닉스",
     "sym": "000660.KS",
     "unit": "원",
-    "price": 1272000.0,
+    "price": 1268000.0,
     "peak": 2919000.0,
     "peakDate": "2026-06-22",
-    "drawdown": -56.4,
-    "daysFromPeak": 171,
+    "drawdown": -56.6,
+    "daysFromPeak": 172,
     "past": [
      {
       "label": "2018~19년",
@@ -338,11 +359,11 @@
     "name": "마이크론",
     "sym": "MU",
     "unit": "$",
-    "price": 739.08,
+    "price": 709.77,
     "peak": 1213.56,
     "peakDate": "2026-06-25",
-    "drawdown": -39.1,
-    "daysFromPeak": 168,
+    "drawdown": -41.5,
+    "daysFromPeak": 169,
     "past": [
      {
       "label": "2018~19년",
@@ -363,7 +384,7 @@
   ],
   "valuation": {
    "삼성전자": {
-    "per": 5.88,
+    "per": 5.87,
     "fper": 4.11,
     "pbr": 2.01,
     "bps": 92903.0,
@@ -401,9 +422,9 @@
     ]
    },
    "SK하이닉스": {
-    "per": 4.85,
-    "fper": 3.58,
-    "pbr": 2.92,
+    "per": 4.79,
+    "fper": 3.54,
+    "pbr": 2.89,
     "bps": 433826.0,
     "eps": 261625.0,
     "feps": 354185.0,
@@ -437,18 +458,17 @@
       "estimate": true
      }
     ]
-   },
-   "마이크론": {
-    "per": 9.12,
-    "fper": 3.61,
-    "pbr": 6.04,
-    "bps": 122.35,
-    "divYield": 0.09,
-    "annual": []
    }
   },
   "flows": {
    "삼성전자": [
+    {
+     "date": "12/10",
+     "foreign": 256881.0,
+     "organ": 31607.0,
+     "individual": -281279.0,
+     "foreignHold": 45.97
+    },
     {
      "date": "12/09",
      "foreign": -687747.0,
@@ -476,16 +496,16 @@
      "organ": 1871819.0,
      "individual": -358463.0,
      "foreignHold": 46.02
-    },
-    {
-     "date": "12/03",
-     "foreign": 1468553.0,
-     "organ": 1366556.0,
-     "individual": -2703671.0,
-     "foreignHold": 46.06
     }
    ],
    "SK하이닉스": [
+    {
+     "date": "12/10",
+     "foreign": -410549.0,
+     "organ": 84115.0,
+     "individual": -349415.0,
+     "foreignHold": 49.28
+    },
     {
      "date": "12/09",
      "foreign": -527278.0,
@@ -513,13 +533,6 @@
      "organ": 57172.0,
      "individual": -130633.0,
      "foreignHold": 49.51
-    },
-    {
-     "date": "12/03",
-     "foreign": -57738.0,
-     "organ": -48285.0,
-     "individual": -573584.0,
-     "foreignHold": 49.59
     }
    ]
   },
@@ -558,7 +571,7 @@
      "chg": -8.18
     }
    ],
-   "asOf": "12/10 14:40 (대만시간)"
+   "asOf": "12/10 18:10 (대만시간)"
   },
   "taiwan": [
    {
@@ -583,7 +596,7 @@
     "yoy": 217.2
    }
   ],
-  "updated": "2026-12-10 15:40",
+  "updated": "2026-12-11 06:40",
   "usShort": {
    "마이크론": {
     "pctFloat": 2.12,
