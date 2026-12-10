@@ -1,47 +1,47 @@
 {
- "asOf": "2026-12-10 11:55 (KST)",
+ "asOf": "2026-12-10 15:55 (KST)",
  "items": [
   {
    "group": "내 종목",
    "label": "삼성전자",
-   "value": "186,600",
+   "value": "186,900",
    "unit": "원",
-   "change": "2.30%",
+   "change": "2.47%",
    "dir": "up",
-   "asOf": "12/10 11:40",
-   "source": "네이버 증권",
+   "asOf": "12/10",
+   "source": "네이버 증권·싱글리스트",
    "sym": "005930.KS"
   },
   {
    "group": "내 종목",
    "label": "SK하이닉스",
-   "value": "1,273,000",
+   "value": "1,268,000",
    "unit": "원",
-   "change": "3.58%",
+   "change": "3.17%",
    "dir": "up",
-   "asOf": "12/10 11:40",
-   "source": "네이버 증권",
+   "asOf": "12/10",
+   "source": "네이버 증권·싱글리스트",
    "sym": "000660.KS"
   },
   {
    "group": "내 종목",
    "label": "LS ELECTRIC",
-   "value": "153,400",
+   "value": "153,500",
    "unit": "원",
-   "change": "0.26%",
+   "change": "0.33%",
    "dir": "up",
-   "asOf": "12/10 11:40",
+   "asOf": "12/10 15:40",
    "source": "네이버 증권",
    "sym": "010120.KS"
   },
   {
    "group": "내 종목",
    "label": "효성중공업",
-   "value": "2,140,000",
+   "value": "2,219,000",
    "unit": "원",
-   "change": "0.14%",
+   "change": "3.84%",
    "dir": "up",
-   "asOf": "12/10 11:40",
+   "asOf": "12/10 15:40",
    "source": "네이버 증권",
    "sym": "298040.KS"
   },
@@ -81,23 +81,23 @@
   {
    "group": "지수",
    "label": "코스피",
-   "value": "5,357.19",
+   "value": "5,351.09",
    "unit": "",
-   "change": "1.83%",
+   "change": "1.71%",
    "dir": "up",
-   "asOf": "12/10 11:40",
-   "source": "네이버 증권",
+   "asOf": "12/10",
+   "source": "네이버 증권·싱글리스트",
    "sym": "^KS11"
   },
   {
    "group": "지수",
    "label": "코스닥",
-   "value": "729.04",
+   "value": "733.78",
    "unit": "",
-   "change": "0.61%",
+   "change": "1.26%",
    "dir": "up",
-   "asOf": "12/10 11:40",
-   "source": "네이버 증권",
+   "asOf": "12/10",
+   "source": "네이버 증권·싱글리스트",
    "sym": "^KQ11"
   },
   {
@@ -159,20 +159,20 @@
    "label": "DDR4 8Gb 현물",
    "value": "44.25",
    "unit": "$",
-   "change": "1.43%",
+   "change": "1주 1.85%↓(DDR4 범용)",
    "dir": "down",
-   "asOf": "11/17",
-   "source": "TrendForce"
+   "asOf": "12/09 주간",
+   "source": "TrendForce(보도)"
   },
   {
    "group": "업황",
    "label": "NAND 512Gb TLC 웨이퍼",
    "value": "14.24",
    "unit": "$",
-   "change": "현물-계약가 괴리 20%↑",
+   "change": "1주 20.46%↓",
    "dir": "down",
-   "asOf": "11/9",
-   "source": "TrendForce"
+   "asOf": "12/09 주간",
+   "source": "TrendForce(보도)"
   },
   {
    "group": "거시",
@@ -188,11 +188,11 @@
   {
    "group": "거시",
    "label": "원/달러",
-   "value": "1,318.30",
+   "value": "1,320.64",
    "unit": "원",
-   "change": "0.4원",
+   "change": "2.8원",
    "dir": "up",
-   "asOf": "12/10 11:40",
+   "asOf": "12/10 15:40",
    "source": "Yahoo Finance",
    "sym": "KRW=X"
   },
