@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10 15:55 (KST)",
+ "asOf": "2026-12-10 22:55 (KST)",
  "items": [
   {
    "group": "내 종목",
@@ -177,22 +177,22 @@
   {
    "group": "거시",
    "label": "美 국채 10년",
-   "value": "4.937",
+   "value": "4.947",
    "unit": "%",
-   "change": "0.067%p",
-   "dir": "down",
-   "asOf": "12/09",
+   "change": "0.010%p",
+   "dir": "up",
+   "asOf": "12/10 22:40",
    "source": "Yahoo Finance",
    "sym": "^TNX"
   },
   {
    "group": "거시",
    "label": "원/달러",
-   "value": "1,320.64",
+   "value": "1,321.42",
    "unit": "원",
-   "change": "2.8원",
+   "change": "3.5원",
    "dir": "up",
-   "asOf": "12/10 15:40",
+   "asOf": "12/10 22:40",
    "source": "Yahoo Finance",
    "sym": "KRW=X"
   },
