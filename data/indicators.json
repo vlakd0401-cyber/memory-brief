@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11 15:55 (KST)",
+ "asOf": "2026-12-11 22:55 (KST)",
  "items": [
   {
    "group": "내 종목",
@@ -188,11 +188,11 @@
   {
    "group": "거시",
    "label": "원/달러",
-   "value": "1,328.28",
+   "value": "1,324.87",
    "unit": "원",
-   "change": "2.0원",
-   "dir": "down",
-   "asOf": "12/11 15:40",
+   "change": "9.0원",
+   "dir": "up",
+   "asOf": "12/11 22:40",
    "source": "Yahoo Finance",
    "sym": "KRW=X"
   },
@@ -201,9 +201,9 @@
    "label": "원/엔(100엔)",
    "value": "820.00",
    "unit": "원",
-   "change": "0.5원",
+   "change": "1.2원",
    "dir": "up",
-   "asOf": "12/11 06:40",
+   "asOf": "12/11 22:40",
    "source": "Yahoo Finance",
    "sym": "JPYKRW=X",
    "scale": 100
