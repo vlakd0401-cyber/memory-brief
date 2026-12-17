@@ -138,8 +138,8 @@
     "date": "2026-12-17",
     "target": 460000.0,
     "feps": 45394.0,
-    "pbr": 1.88,
-    "foreignRate": 45.66
+    "pbr": 1.92,
+    "foreignRate": 45.64
    }
   ],
   "SK하이닉스": [
@@ -280,8 +280,8 @@
     "date": "2026-12-17",
     "target": 2920952.0,
     "feps": 354185.0,
-    "pbr": 2.72,
-    "foreignRate": 49.09
+    "pbr": 2.83,
+    "foreignRate": 49.04
    }
   ],
   "spot": [
@@ -433,10 +433,10 @@
     "name": "삼성전자",
     "sym": "005930.KS",
     "unit": "원",
-    "price": 174000.0,
+    "price": 178300.0,
     "peak": 362500.0,
     "peakDate": "2026-06-18",
-    "drawdown": -52.0,
+    "drawdown": -50.8,
     "daysFromPeak": 182,
     "past": [
      {
@@ -459,10 +459,10 @@
     "name": "SK하이닉스",
     "sym": "000660.KS",
     "unit": "원",
-    "price": 1176000.0,
+    "price": 1226000.0,
     "peak": 2919000.0,
     "peakDate": "2026-06-22",
-    "drawdown": -59.7,
+    "drawdown": -58.0,
     "daysFromPeak": 178,
     "past": [
      {
@@ -510,16 +510,16 @@
   ],
   "valuation": {
    "삼성전자": {
-    "per": 5.5,
-    "fper": 3.85,
-    "pbr": 1.88,
+    "per": 5.61,
+    "fper": 3.93,
+    "pbr": 1.92,
     "bps": 92903.0,
     "eps": 31809.0,
     "feps": 45394.0,
-    "divYield": 3.44,
-    "foreignRate": 45.66,
+    "divYield": 3.4,
+    "foreignRate": 45.64,
     "high52": 380000.0,
-    "low52": 103300.0,
+    "low52": 104400.0,
     "annual": [
      {
       "year": "2023",
@@ -541,23 +541,23 @@
      },
      {
       "year": "2026",
-      "pbr": 1.59,
+      "pbr": 1.61,
       "bps": 107836.0,
       "estimate": true
      }
     ]
    },
    "SK하이닉스": {
-    "per": 4.51,
-    "fper": 3.33,
-    "pbr": 2.72,
+    "per": 4.69,
+    "fper": 3.47,
+    "pbr": 2.83,
     "bps": 433826.0,
     "eps": 261625.0,
     "feps": 354185.0,
-    "divYield": 1.96,
-    "foreignRate": 49.09,
+    "divYield": 1.92,
+    "foreignRate": 49.04,
     "high52": 3002000.0,
-    "low52": 525000.0,
+    "low52": 537000.0,
     "annual": [
      {
       "year": "2023",
@@ -579,16 +579,16 @@
      },
      {
       "year": "2026",
-      "pbr": 2.05,
-      "bps": 563196.0,
+      "pbr": 2.09,
+      "bps": 563809.0,
       "estimate": true
      }
     ]
    },
    "마이크론": {
-    "per": 10.0,
-    "fper": 3.65,
-    "pbr": 6.07,
+    "per": 10.73,
+    "fper": 3.93,
+    "pbr": 6.55,
     "bps": 122.35,
     "divYield": 0.08,
     "annual": []
@@ -674,12 +674,12 @@
    "삼성전자": {
     "target": 460000.0,
     "recomm": 4.0,
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    },
    "SK하이닉스": {
     "target": 2920952.0,
     "recomm": 4.0,
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    }
   },
   "spot": {
@@ -730,7 +730,7 @@
     "yoy": 226.5
    }
   ],
-  "updated": "2026-12-17 06:40",
+  "updated": "2026-12-17 11:41",
   "usShort": {
    "마이크론": {
     "pctFloat": 2.16,
@@ -742,7 +742,7 @@
   }
  },
  "manual": {
-  "updated": "2026-12-17 06:55",
+  "updated": "2026-12-17 11:55",
   "bull": [
    "애플-마이크론 85억달러 메모리 구매 계약(12/16) 등 대형 고객의 장기 물량 확보 사례가 나오며 LTA 기반 마진 방어 논리 강화",
    "AI 칩 수요 견조 신호: 브로드컴 FY4분기 AI 반도체 매출 223억달러(+245%), 매출 354억달러로 가이던스 상회(12/9)",
@@ -1062,6 +1062,11 @@
   ],
   "supply": [
    {
+    "text": "삼성전자, 美 텍사스 투자 최대 1,330억달러로 확대…테일러 팹 3곳 추가, HBM 핵심칩·첫 美 첨단 패키징(12/16)",
+    "source": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261217086000003"
+   },
+   {
     "text": "솔리다임, 美 뉴욕주 450억달러 낸드 공장 계획 철회(로이터 12/4). 中 다롄 장비 반입 허가 지연·낸드 성장 둔화 영향",
     "source": "더퍼블릭(로이터 인용)",
     "url": "https://www.thepublic.kr/news/articleView.html?idxno=330093"
@@ -1090,11 +1095,6 @@
     "text": "BNP파리바: D램·낸드 수급이 2027년 중반부터 균형에 가까워질 수 있음(기존 예상 2028년 중반)",
     "source": "GuruFocus",
     "url": "https://www.gurufocus.com/news/9219604/micron-technology-mu-faces-major-stock-decline-amid-2028-profit-cliff-concerns"
-   },
-   {
-    "text": "중국 추격: 화웨이 HBM(데이터 핀 밀도 2배) 2월 학회 공개 예정, YMTC는 하이브리드 본딩 특허로 삼성·SK와 크로스 라이선스",
-    "source": "한국일보",
-    "url": "https://www.hankookilbo.com/news/article/A2026112615310005832"
    }
   ],
   "events": [
