@@ -154,6 +154,13 @@
     "feps": 45308.0,
     "pbr": 1.91,
     "foreignRate": 45.61
+   },
+   {
+    "date": "2026-12-20",
+    "target": 460000.0,
+    "feps": 45308.0,
+    "pbr": 1.91,
+    "foreignRate": 45.61
    }
   ],
   "SK하이닉스": [
@@ -306,6 +313,13 @@
    },
    {
     "date": "2026-12-19",
+    "target": 2920952.0,
+    "feps": 354185.0,
+    "pbr": 2.82,
+    "foreignRate": 49.07
+   },
+   {
+    "date": "2026-12-20",
     "target": 2920952.0,
     "feps": 354185.0,
     "pbr": 2.82,
@@ -466,6 +480,13 @@
     "DDR4 16Gb": 67.0,
     "DDR4 8Gb": 39.0,
     "NAND 512Gb TLC": 10.069
+   },
+   {
+    "date": "2026-12-20",
+    "DDR5 16Gb": 51.333,
+    "DDR4 16Gb": 67.0,
+    "DDR4 8Gb": 39.0,
+    "NAND 512Gb TLC": 10.069
    }
   ]
  },
@@ -479,7 +500,7 @@
     "peak": 362500.0,
     "peakDate": "2026-06-18",
     "drawdown": -50.9,
-    "daysFromPeak": 184,
+    "daysFromPeak": 185,
     "past": [
      {
       "label": "2018~19년",
@@ -505,7 +526,7 @@
     "peak": 2919000.0,
     "peakDate": "2026-06-22",
     "drawdown": -58.0,
-    "daysFromPeak": 180,
+    "daysFromPeak": 181,
     "past": [
      {
       "label": "2018~19년",
@@ -531,7 +552,7 @@
     "peak": 1213.56,
     "peakDate": "2026-06-25",
     "drawdown": -33.6,
-    "daysFromPeak": 177,
+    "daysFromPeak": 178,
     "past": [
      {
       "label": "2018~19년",
@@ -628,10 +649,10 @@
     ]
    },
    "마이크론": {
-    "per": 7.27,
+    "per": 7.76,
     "fper": 3.91,
-    "pbr": 6.59,
-    "bps": 122.35,
+    "pbr": 4.96,
+    "bps": 162.431,
     "divYield": 0.07,
     "annual": []
    }
@@ -772,7 +793,7 @@
     "yoy": 226.5
    }
   ],
-  "updated": "2026-12-19 09:41",
+  "updated": "2026-12-20 09:41",
   "usShort": {
    "마이크론": {
     "pctFloat": 2.16,
@@ -784,7 +805,7 @@
   }
  },
  "manual": {
-  "updated": "2026-12-19 09:55",
+  "updated": "2026-12-20 09:55",
   "bull": [
    "애플-마이크론 85억달러 메모리 구매 계약(12/16) 등 대형 고객의 장기 물량 확보 사례가 나오며 LTA 기반 마진 방어 논리 강화",
    "AI 칩 수요 견조 신호: 브로드컴 FY4분기 AI 반도체 매출 223억달러(+245%), 매출 354억달러로 가이던스 상회(12/9)",
@@ -1115,6 +1136,11 @@
   ],
   "demand": [
    {
+    "text": "옴디아: 2027년 D램 ASP +40.9%(9월 31.5%에서 상향), 매출 1조1,428억달러로 첫 1조달러. 2028년 +10.3% 후 2029년 -6.1% 전망(12/20)",
+    "source": "조선비즈",
+    "url": "https://biz.chosun.com/it-science/ict/2026/12/20/KANDBQKCDBCBNLNVWKT7RFBJBM/"
+   },
+   {
     "text": "마이크론 FY27 1분기 매출 636억달러(+366%), 조정 매출총이익률 87%, 2분기 가이던스 680억달러로 또 사상 최대 전망(12/17)",
     "source": "finwire",
     "url": "https://finwire.io/news/stock-markets-news/micron-shares-slip-5-despite-record-quarter-strong-outlook"
@@ -1143,11 +1169,6 @@
     "text": "무디스: 하이퍼스케일러 5곳·코어위브 2027년 자본지출 1조달러 상회 전망, AI용 메모리 2027~28년 물량 거의 매진. 단 현금흐름(6,440억달러)보다 지출(올해 8,000억달러)이 커 자금조달 부담 경고",
     "source": "연합뉴스",
     "url": "https://www.yna.co.kr/view/AKR20261201126000009"
-   },
-   {
-    "text": "알파벳 2026년 설비투자 가이던스 1,950억~2,050억달러로 상향, 2027년 더 크게 증가 예고. 구글 클라우드 매출 +103%",
-    "source": "FX Leaders",
-    "url": "https://fxleaders.com/news/2026/11/25/alphabet-stock-goog-breaks-key-270-support-as-tiger-global-cuts-ai-spending-and-competition-weigh-on-google"
    }
   ],
   "supply": [
