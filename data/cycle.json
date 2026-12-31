@@ -238,6 +238,13 @@
     "feps": 45093.0,
     "pbr": 1.9,
     "foreignRate": 45.5
+   },
+   {
+    "date": "2027-01-01",
+    "target": 450000.0,
+    "feps": 45093.0,
+    "pbr": 1.9,
+    "foreignRate": 45.5
    }
   ],
   "SK하이닉스": [
@@ -474,6 +481,13 @@
    },
    {
     "date": "2026-12-31",
+    "target": 2868571.0,
+    "feps": 353934.0,
+    "pbr": 2.6,
+    "foreignRate": 49.05
+   },
+   {
+    "date": "2027-01-01",
     "target": 2868571.0,
     "feps": 353934.0,
     "pbr": 2.6,
@@ -718,6 +732,13 @@
     "DDR4 16Gb": 60.625,
     "DDR4 8Gb": 37.4,
     "NAND 512Gb TLC": 9.236
+   },
+   {
+    "date": "2027-01-01",
+    "DDR5 16Gb": 47.729,
+    "DDR4 16Gb": 60.625,
+    "DDR4 8Gb": 37.4,
+    "NAND 512Gb TLC": 9.236
    }
   ]
  },
@@ -731,7 +752,7 @@
     "peak": 362500.0,
     "peakDate": "2026-06-18",
     "drawdown": -51.4,
-    "daysFromPeak": 196,
+    "daysFromPeak": 197,
     "past": [
      {
       "label": "2018~19년",
@@ -757,7 +778,7 @@
     "peak": 2919000.0,
     "peakDate": "2026-06-22",
     "drawdown": -61.5,
-    "daysFromPeak": 192,
+    "daysFromPeak": 193,
     "past": [
      {
       "label": "2018~19년",
@@ -779,24 +800,24 @@
     "name": "마이크론",
     "sym": "MU",
     "unit": "$",
-    "price": 698.22,
+    "price": 680.03,
     "peak": 1213.56,
     "peakDate": "2026-06-25",
-    "drawdown": -42.5,
-    "daysFromPeak": 189,
+    "drawdown": -44.0,
+    "daysFromPeak": 190,
     "past": [
      {
       "label": "2018~19년",
       "drawdown": -50.6,
-      "peakDate": "2018-06-04",
-      "troughDate": "2018-12-17",
+      "peakDate": "2018-06-03",
+      "troughDate": "2018-12-16",
       "months": 6
      },
      {
       "label": "2021~23년",
       "drawdown": -48.7,
-      "peakDate": "2022-01-10",
-      "troughDate": "2022-12-26",
+      "peakDate": "2022-01-09",
+      "troughDate": "2022-12-25",
       "months": 12
      }
     ]
@@ -810,7 +831,7 @@
     "bps": 92903.0,
     "eps": 31809.0,
     "feps": 45093.0,
-    "divYield": 3.27,
+    "divYield": null,
     "foreignRate": 45.5,
     "high52": 380000.0,
     "low52": 111600.0,
@@ -1016,7 +1037,7 @@
     "yoy": 226.5
    }
   ],
-  "updated": "2026-12-31 22:40",
+  "updated": "2027-01-01 06:40",
   "usShort": {
    "마이크론": {
     "pctFloat": 2.32,
@@ -1028,7 +1049,7 @@
   }
  },
  "manual": {
-  "updated": "2026-12-31 22:55",
+  "updated": "2027-01-01 06:55",
   "bull": [
    "애플-마이크론 85억달러 메모리 구매 계약(12/16) 등 대형 고객의 장기 물량 확보 사례가 나오며 LTA 기반 마진 방어 논리 강화",
    "AI 칩 수요 견조 신호: 브로드컴 FY4분기 AI 반도체 매출 223억달러(+245%), 매출 354억달러로 가이던스 상회(12/9)",
